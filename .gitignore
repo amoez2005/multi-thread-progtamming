@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+search_results.txt
+sample_logs/
+auth/
+billing/
+gateway/
+notifications/
+
+doc.txt
+New Text Document.txt
